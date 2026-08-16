@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ipset type="hash:net">
+  <option name="family" value="inet6"/>
+  <entry>fc00::/7</entry>
+  <entry>fe80::/10</entry>
+  <entry>::1/128</entry>
+  <entry>::/128</entry>
+  <entry>2001:db8::/32</entry>
+</ipset>
