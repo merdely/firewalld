@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ipset type="hash:net">
+  <option name="family" value="inet6"/>
+  <entry>fd50:5c85:7eca:a0b4::/62</entry>
+</ipset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policy target="ACCEPT">
+  <masquerade/>
+  <rule family="ipv6">
+    <source address="fd7f:36fe:4d0f::/48"/>
+    <masquerade/>
+  </rule>
+  <ingress-zone name="docker-public"/>
+  <egress-zone name="ANY"/>
+</policy>

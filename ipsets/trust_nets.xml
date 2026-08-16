@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ipset type="hash:ip">
+  <entry>192.168.1.0/24</entry>
+  <entry>172.16.3.0/24</entry>
+  <entry>127.0.0.1</entry>
+</ipset>

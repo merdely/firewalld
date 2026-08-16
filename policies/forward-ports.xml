@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policy target="CONTINUE">
+  <rule family="ipv4">
+    <source ipset="home_nets"/>
+    <forward-port port="443" protocol="tcp" to-port="443" to-addr="192.168.201.10"/>
+  </rule>
+  <rule family="ipv4">
+    <source ipset="home_nets"/>
+    <forward-port port="80" protocol="tcp" to-port="80" to-addr="192.168.201.10"/>
+  </rule>
+  <rule family="ipv6">
+    <source ipset="home_nets6"/>
+    <forward-port port="443" protocol="tcp" to-port="443" to-addr="2001:db8:0:d0c:5afe:0:201:10"/>
+  </rule>
+  <rule family="ipv6">
+    <source ipset="home_nets6"/>
+    <forward-port port="80" protocol="tcp" to-port="80" to-addr="2001:db8:0:d0c:5afe:0:201:10"/>
+  </rule>
+  <ingress-zone name="ANY"/>
+  <egress-zone name="HOST"/>
+</policy>
